@@ -2,7 +2,6 @@ import { useState } from "react";
 import "./App.css";
 
 function App() {
-  // let count = 0;
   let [count, setCount] = useState(0);
 
   const inc = () => {
